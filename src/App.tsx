@@ -2,7 +2,6 @@ import React from 'react';
 import {
   AppBar,
   Box,
-  Button,
   Container,
   CssBaseline,
   Grid as MuiGrid,
@@ -63,7 +62,8 @@ function App() {
     const count = 3 + Math.floor(Math.random() * 3); // 3-5 samples
 
     for (let i = 0; i < count; i++) {
-      let x, y;
+      let x: number;
+      let y: number;
       do {
         x = Math.floor(Math.random() * gridSize.cols);
         y = Math.floor(Math.random() * gridSize.rows);
