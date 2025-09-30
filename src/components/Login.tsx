@@ -48,30 +48,30 @@ const Login: React.FC = () => {
       >
         <Paper elevation={3} sx={{ p: 4, width: '100%' }}>
           <Typography variant="h4" component="h1" gutterBottom align="center">
-            Manipulator Control
+            Управление манипулятором
           </Typography>
           <Typography variant="body2" color="text.secondary" align="center" sx={{ mb: 3 }}>
-            Authorization Required
+            Требуется авторизация
           </Typography>
 
           {error && (
             <Alert severity="error" sx={{ mb: 2 }}>
-              Invalid credentials. Use admin/admin
+              Неверные учетные данные. Используйте admin/admin
             </Alert>
           )}
 
           <form onSubmit={handleSubmit(onSubmit)}>
             <TextField
-              {...register('username', { required: 'Username is required' })}
-              label="Username"
+              {...register('username', { required: 'Имя пользователя обязательно' })}
+              label="Имя пользователя"
               fullWidth
               margin="normal"
               error={!!errors.username}
               helperText={errors.username?.message}
             />
             <TextField
-              {...register('password', { required: 'Password is required' })}
-              label="Password"
+              {...register('password', { required: 'Пароль обязателен' })}
+              label="Пароль"
               type="password"
               fullWidth
               margin="normal"
@@ -85,7 +85,7 @@ const Login: React.FC = () => {
               size="large"
               sx={{ mt: 3 }}
             >
-              Login
+              Войти
             </Button>
           </form>
         </Paper>
